@@ -1,0 +1,149 @@
+#dashboard {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(420px, 1.6fr) minmax(
+      220px,
+      1fr
+    );
+  gap: 20px;
+  width: min(1280px, calc(100vw - 40px));
+  margin: 24px auto 40px auto;
+}
+
+.dashboard-column,
+.dashboard-main {
+  background: linear-gradient(180deg, #131b26, #10151d);
+  border: 1px solid #2a3342;
+  border-radius: 16px;
+  padding: 18px;
+  min-height: 72vh;
+  box-sizing: border-box;
+}
+
+.dashboard-column h3,
+.dashboard-main h2 {
+  margin-top: 0;
+  color: #ecf3ff;
+  letter-spacing: 0.2px;
+}
+
+.repo-card {
+  margin-bottom: 14px;
+  padding: 14px;
+  border: 1px solid #2b3443;
+  border-radius: 12px;
+  background: #0f1520;
+}
+
+.repo-card h4 {
+  margin: 0 0 4px 0;
+  color: #f2f5ff;
+}
+
+.repo-card p {
+  margin: 0;
+  color: #aeb8c7;
+}
+
+#search {
+  margin-bottom: 16px;
+}
+
+#search input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #2d3748;
+  padding: 10px 12px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background: #0b1018;
+  color: #e7edf8;
+}
+
+.detection-block {
+  margin-top: 10px;
+  border-top: 1px dashed #364255;
+  padding-top: 10px;
+}
+
+.risk-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.risk-pill,
+.detectability-pill {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.detectability-pill {
+  border: 1px solid #4b576e;
+  color: #d3ddef;
+}
+
+.risk-low {
+  background: #1f4a2e;
+  color: #c5f4d3;
+}
+
+.risk-medium {
+  background: #4b3a1f;
+  color: #ffd79f;
+}
+
+.risk-high {
+  background: #5a2020;
+  color: #ffd0d0;
+}
+
+.signal-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 10px;
+}
+
+.signal-grid p {
+  margin: 0;
+  font-size: 12px;
+  color: #b9c5d6;
+}
+
+.detection-muted {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #95a2b7;
+}
+
+.insights-panel ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #d1daea;
+}
+
+.insights-panel li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1100px) {
+  #dashboard {
+    grid-template-columns: 1fr;
+    width: calc(100vw - 24px);
+    margin-top: 16px;
+  }
+
+  .dashboard-column,
+  .dashboard-main {
+    min-height: auto;
+  }
+
+  .signal-grid {
+    grid-template-columns: 1fr;
+  }
+}
